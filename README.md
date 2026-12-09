@@ -1,18 +1,31 @@
 <!-- ─────────────────────────────  HEADER  ───────────────────────────── -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0E0E0E,100:1C1A17&height=160&section=header&text=Abhiram%20N%20J&fontColor=F5F1EA&fontSize=52&fontAlignY=46&desc=engineer%20%C2%B7%20tinkerer%20%C2%B7%20product%20maker&descSize=16&descAlignY=72&descAlign=50" alt="Abhiram N J" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0E0E0E,60:1F150D,100:F26B1D&height=190&section=header&text=Abhiram%20N%20J&fontColor=F5F1EA&fontSize=60&fontAlign=26&fontAlignY=42&desc=tinkerer%20%C2%B7%20problem%20solver%20%C2%B7%20product%20maker&descSize=17&descAlign=25&descAlignY=68&animation=fadeIn" alt="Abhiram N J" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=F26B1D&center=true&vCenter=true&width=560&lines=Engineer+%40+Tech4Good+Community;Building+calm%2C+useful+apps+at+Kunj+Company;3D+printing+things+for+my+desk;Teaching+AI+agents+to+ship+for+me" alt="What I do" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=F26B1D&center=true&vCenter=true&width=620&height=40&lines=%3E+Engineer+%40+Tech4Good+Community;%3E+Building+calm%2C+useful+apps+at+Kunj+Company;%3E+Running+Maker+Faire+Kochi;%3E+3D+printing+things+for+my+desk;%3E+Teaching+AI+agents+to+ship+for+me" alt="What I do" />
 </p>
 
 <p align="center">
-  <a href="https://abhiramnj.com"><img src="https://img.shields.io/badge/abhiramnj.com-0E0E0E?style=flat-square&logo=googlechrome&logoColor=F26B1D" alt="Website" /></a>
-  <a href="https://kunj.company"><img src="https://img.shields.io/badge/Kunj%20Company-0E0E0E?style=flat-square&logo=leaflet&logoColor=F26B1D" alt="Kunj Company" /></a>
-  <a href="https://linkedin.com/in/abhiram-n-j"><img src="https://img.shields.io/badge/LinkedIn-0E0E0E?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0YyNkIxRCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn" /></a>
-  <a href="https://x.com/twilightyabhi"><img src="https://img.shields.io/badge/X-0E0E0E?style=flat-square&logo=x&logoColor=F26B1D" alt="X" /></a>
-  <a href="https://instagram.com/abhiramhhh"><img src="https://img.shields.io/badge/Instagram-0E0E0E?style=flat-square&logo=instagram&logoColor=F26B1D" alt="Instagram" /></a>
-  <a href="mailto:hi@abhiramnj.com"><img src="https://img.shields.io/badge/hi%40abhiramnj.com-0E0E0E?style=flat-square&logo=maildotru&logoColor=F26B1D" alt="Email" /></a>
+  <a href="https://abhiramnj.com"><img src="https://img.shields.io/badge/abhiramnj.com-0E0E0E?style=for-the-badge&logo=googlechrome&logoColor=F26B1D" alt="Website" /></a>
+  <a href="https://linkedin.com/in/abhiram-n-j"><img src="https://img.shields.io/badge/LinkedIn-0E0E0E?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0YyNkIxRCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=&logoColor=F26B1D" alt="LinkedIn" /></a>
+  <a href="https://x.com/twilightyabhi"><img src="https://img.shields.io/badge/X-0E0E0E?style=for-the-badge&logo=x&logoColor=F26B1D" alt="X" /></a>
+  <a href="https://instagram.com/abhiramhhh"><img src="https://img.shields.io/badge/Instagram-0E0E0E?style=for-the-badge&logo=instagram&logoColor=F26B1D" alt="Instagram" /></a>
+  <a href="mailto:hi@abhiramnj.com"><img src="https://img.shields.io/badge/Email-0E0E0E?style=for-the-badge&logo=maildotru&logoColor=F26B1D" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <a href="https://abhiramnj.com"><img src="https://img.shields.io/badge/India-1C1A17?style=flat-square&logo=googlemaps&logoColor=F26B1D" alt="India" /></a>
+  <a href="https://tech4goodcommunity.com"><img src="https://img.shields.io/badge/Engineer-Tech4Good%20Community-F26B1D?labelColor=1C1A17&style=flat-square&logo=opensourceinitiative&logoColor=F26B1D" alt="Tech4Good Community" /></a>
+  <a href="https://kunj.company"><img src="https://img.shields.io/badge/Maker-Kunj%20Company-F26B1D?labelColor=1C1A17&style=flat-square&logo=leaflet&logoColor=F26B1D" alt="Kunj Company" /></a>
+  <a href="https://makerfaire.in"><img src="https://img.shields.io/badge/Organiser-Maker%20Faire%20Kochi-F26B1D?labelColor=1C1A17&style=flat-square&logo=makerbot&logoColor=F26B1D" alt="Maker Faire Kochi" /></a>
+  <a href="https://gdg.community.dev/gdg-cloud-kochi/"><img src="https://img.shields.io/badge/Organiser-GDG%20Cloud%20Kochi-F26B1D?labelColor=1C1A17&style=flat-square&logo=googlecloud&logoColor=F26B1D" alt="GDG Cloud Kochi" /></a>
+  <br />
+  <img src="https://img.shields.io/badge/now-building%20%26%20printing-F5F1EA?style=flat-square&labelColor=1C1A17&logo=bambulab&logoColor=F26B1D" alt="Status" />
+  <img src="https://img.shields.io/badge/night%20owl-%F0%9F%A6%89-F5F1EA?style=flat-square&labelColor=1C1A17" alt="Night owl" />
+  <img src="https://img.shields.io/badge/open%20to-collabs-F5F1EA?style=flat-square&labelColor=1C1A17&logo=githubsponsors&logoColor=F26B1D" alt="Open to collabs" />
+  <a href="https://github.com/twilighty-abhi?tab=followers"><img src="https://img.shields.io/github/followers/twilighty-abhi?style=flat-square&label=followers&labelColor=1C1A17&color=F5F1EA&logo=github&logoColor=F26B1D" alt="Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=twilighty-abhi&label=profile%20views&color=F26B1D&style=flat-square" alt="Profile views" />
 </p>
 
 <br />
@@ -70,7 +83,7 @@ I like making things you can hold *and* things you can install: Android apps, se
 
 ### `~/community`
 
-I help organise **[GDG Cloud Kochi](https://gdg.community.dev/gdg-cloud-kochi/)** and several other tech communities around Kerala. I'm also running **Maker Faire Kochi**, the first licensed Maker Faire in Kerala.
+I help organise **[GDG Cloud Kochi](https://gdg.community.dev/gdg-cloud-kochi/)** and several other tech communities around Kerala. I'm also running **[Maker Faire Kochi](https://makerfaire.in)**, the first licensed Maker Faire in Kerala.
 
 <br />
 
