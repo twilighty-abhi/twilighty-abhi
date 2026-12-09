@@ -1,42 +1,64 @@
-
 <h1 align="center">Hi 👋, I'm Abhiram</h1>
-<h3 align="center">Aka, Twilighty Abhi</h3>
-<h3 align="center">A passionate programmer and community evangelist from India <sub>also a podcaster</sub></h3>
+<h3 align="center">aka <b>Twilighty Abhi</b></h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=twilighty-abhi&label=Profile%20views&color=0e75b6&style=flat" alt="twilighty-abhi" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=twilighty-abhi" alt="twilighty-abhi" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/twilightyabhi" target="blank"><img src="https://img.shields.io/twitter/follow/twilightyabhi?logo=twitter&style=for-the-badge" alt="twilightyabhi" /></a> </p>
-
-- 🔭 I’m currently working on **Containers**
-
-- 🌱 I’m currently learning **Web development, DevOps and BTech (Senior year) too**
-
-- 💬 Ask me about **auto hot key**
-
-- 📫 How to reach me **hi@abhiramnj.com**
-
-- ⚡ Fun factor **I may or may not exist as the person that you thought I'm.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/twilightyabhi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="twilightyabhi" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/abhiram-n-j" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhiram-n-j" height="30" width="40" /></a>
-<a href="https://instagram.com/abhiramhhh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abhiramhhh" height="30" width="40" /></a>
-<a href="/https://anchor.fm/s/49516dd4/podcast/rss" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="https://anchor.fm/s/49516dd4/podcast/rss" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/twilighty-abhi">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Engineer+%40+Tech4Good+Community;Programmer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Community+Evangelist;Podcaster+%F0%9F%8E%99%EF%B8%8F;AutoHotkey+nerd" alt="Typing SVG" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://x.com/twilightyabhi"><img src="https://img.shields.io/badge/X-@twilightyabhi-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://linkedin.com/in/abhiram-n-j"><img src="https://img.shields.io/badge/LinkedIn-abhiram--n--j-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/abhiramhhh"><img src="https://img.shields.io/badge/Instagram-abhiramhhh-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:hi@abhiramnj.com"><img src="https://img.shields.io/badge/Email-hi%40abhiramnj.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://anchor.fm/s/49516dd4/podcast/rss"><img src="https://img.shields.io/badge/Podcast-Listen-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Podcast" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=twilighty-abhi&show_icons=true&locale=en&layout=compact" alt="twilighty-abhi" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=twilighty-abhi&show_icons=true&locale=en" alt="twilighty-abhi" /></p>
+## 🙋 About me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=twilighty-abhi&" alt="twilighty-abhi" /></p>
+- 💼 **Engineer at Tech4Good Community**, building technology for social good
+- 🌍 A passionate programmer and **community evangelist** from India
+- 🐳 Into **containers, DevOps and the web**, and always learning something new
+- 🎙️ Also a **podcaster**
+- 💬 Ask me about **AutoHotkey**
+- ⚡ Fun fact: *I may or may not exist as the person you think I am.*
 
-<!---
-twilighty-abhi/twilighty-abhi is a ✨ special ✨ repository because its `MYSELF.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 🛠️ Tech stack
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,cpp,php,html,linux,docker,arduino,figma,ai,ps,unreal&perline=11" alt="Tech stack" />
+  </a>
+</p>
+
+## 🚀 Featured projects
+
+<p align="left">
+  <a href="https://github.com/twilighty-abhi?tab=repositories&type=source&sort=stargazers"><img src="https://img.shields.io/badge/Explore-my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
+</p>
+
+## 🤝 Community work
+
+- 🌱 Engineer and community member at **Tech4Good Community**, using tech to drive positive impact
+- 📣 Community evangelist: organizing, speaking at and helping run tech community events across India
+- 🎙️ Sharing stories and conversations on my podcast
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=twilighty-abhi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=twilighty-abhi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=twilighty-abhi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=twilighty-abhi&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" /></a>
+</p>
+
+<p align="center"><sub>Last updated: December 2026</sub></p>
