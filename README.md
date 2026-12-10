@@ -19,7 +19,7 @@
   <a href="https://tech4goodcommunity.com"><img src="https://img.shields.io/badge/Engineer-Tech4Good%20Community-F26B1D?labelColor=1C1A17&style=flat-square&logo=opensourceinitiative&logoColor=F26B1D" alt="Tech4Good Community" /></a>
   <a href="https://kunj.company"><img src="https://img.shields.io/badge/Maker-Kunj%20Company-F26B1D?labelColor=1C1A17&style=flat-square&logo=leaflet&logoColor=F26B1D" alt="Kunj Company" /></a>
   <a href="https://makerfaire.in"><img src="https://img.shields.io/badge/Organiser-Maker%20Faire%20Kochi-F26B1D?labelColor=1C1A17&style=flat-square&logo=makerbot&logoColor=F26B1D" alt="Maker Faire Kochi" /></a>
-  <a href="https://gdg.community.dev/gdg-cloud-kochi/"><img src="https://img.shields.io/badge/Organiser-GDG%20Cloud%20Kochi-F26B1D?labelColor=1C1A17&style=flat-square&logo=googlecloud&logoColor=F26B1D" alt="GDG Cloud Kochi" /></a>
+  <a href="https://gdg.community.dev/gdg-cloud-kochi/"><img src="https://img.shields.io/badge/Core Team-GDG%20Cloud%20Kochi-F26B1D?labelColor=1C1A17&style=flat-square&logo=googlecloud&logoColor=F26B1D" alt="GDG Cloud Kochi" /></a>
   <br />
   <img src="https://img.shields.io/badge/now-building%20%26%20printing-F5F1EA?style=flat-square&labelColor=1C1A17&logo=bambulab&logoColor=F26B1D" alt="Status" />
   <img src="https://img.shields.io/badge/night%20owl-%F0%9F%A6%89-F5F1EA?style=flat-square&labelColor=1C1A17" alt="Night owl" />
